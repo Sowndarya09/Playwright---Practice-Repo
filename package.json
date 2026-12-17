@@ -1,0 +1,19 @@
+{
+  "name": "looker-eval",
+  "version": "1.0.0",
+  "description": "Playwright evaluation project for Looker dashboard automation",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:chrome": "npx playwright test --project=chromium",
+    "test:report": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "Sowndarya",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "@types/node": "^26.1.1",
+    "typescript": "^5.0.0"
+  }
+}
